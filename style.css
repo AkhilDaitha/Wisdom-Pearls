@@ -1,0 +1,176 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+}
+/* NAVIGATION BAR */
+.navbar {
+    background-color: #4b2e83;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar h1 {
+    margin: 0;
+}
+
+.nav-btn {
+    background-color: #ffcc00;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.nav-btn:hover {
+    background-color: #e6b800;
+    transform: translateX(2px);
+    transform: translateY(2px);
+    transition:0.3s;
+}
+.red{
+    background-color: red;
+}
+.green{
+    background-color: green;
+}
+ /* MAIN CONTENT  */
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.main-box {
+    background-color: #ffffff;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    height: 70%;
+    width: 75%;
+    padding: 40px;
+    text-align: center;
+    border-radius: 15px;
+    color: rgb(177, 174, 174);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+.quote{
+    color: white;
+    background-color: rgb(240, 105, 240);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10%;
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+.quote:hover{
+     background-color: rgb(241, 26, 108);
+        transform: translateX(2px);
+        transform: translateY(2px);
+        transition:0.1s;
+        box-shadow:0 10px 25px rgba(237, 54, 3, 0.2);
+}
+/* ticket */
+.ticket{
+            display: block;
+            background:white;
+            height: 200px;
+            width:350px;
+            padding:25px;
+            border-radius:20px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.2);
+            position:absolute;
+            left: 38%;
+            top: 35%;
+            z-index: 10;
+        }
+        .ticket h2{
+            text-align:center;
+            margin-bottom:20px;
+            font-weight:700;
+        }
+        .ticket input{
+            width:92%;
+            padding:12px;
+            border:2px solid #a18cd1;
+            border-radius:12px;
+            margin-bottom:15px;
+            font-size:16px;
+        }
+
+        .ticket button{
+            width:100%;
+            padding:12px;
+            background:#a18cd1;
+            color:white;
+            font-size:16px;
+            border:1px solid #a18cd1;
+            border-radius:12px;
+            transition:0.3s;
+        }
+        .close{
+            height: 25px;
+            width: 25px;
+            border-radius: 50%;
+            background-color: red;
+            position: absolute;
+        right: 10px;
+        top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .close:hover{
+        background-color: rgb(213, 49, 49);
+        transform: translateX(2px);
+        transform: translateY(2px);
+        transition:0.3s;
+        }
+    .upl:hover{
+    background-color: #8c71ca;
+    transform: translateX(2px);
+    transform: translateY(2px);
+    }
+
+    /* deleting ticket */
+.deleteTickets {
+    background: white;
+    height: auto; 
+    min-height: 200px;
+    width: 350px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    position: absolute;
+    left: 38%;
+    top: 35%;
+    z-index: 12;
+    display: flex;      
+    flex-direction: column;
+    gap: 15px;
+}
+
+.options-grid {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px;       
+    justify-content: center;
+}
+
+.delete-options {
+    height: 50px;
+    width: 50px;
+    font-size: large;
+    border-radius: 50%;
+    background-color: yellow;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
